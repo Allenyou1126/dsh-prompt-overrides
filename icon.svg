@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="Prompt section overrides">
+  <rect x="7.5" y="4.5" width="21" height="27" rx="4" fill="none" stroke="#64748b" stroke-width="2"/>
+  <path d="M12 11.5h12M12 22.5h12M12 28h7" stroke="#94a3b8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 17h12" stroke="#4f46e5" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M25.2 17h2.6m0 0-1.4-1.4m1.4 1.4-1.4 1.4" fill="none" stroke="#4f46e5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

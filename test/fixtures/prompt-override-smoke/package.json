@@ -1,0 +1,12 @@
+{
+  "name": "@local/dsh-prompt-override-smoke",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Temporary preset used to verify dsh-prompt-overrides end to end.",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

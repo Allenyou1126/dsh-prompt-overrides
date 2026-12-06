@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt section overrides",
+    "description": "Override named system prompt sections from an agent preset's Cordis configuration."
+  }
+}

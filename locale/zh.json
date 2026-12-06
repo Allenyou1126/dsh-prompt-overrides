@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "系统提示词段落覆盖",
+    "description": "在 Agent Preset 的 Cordis 配置中按名称覆盖系统提示词段落。"
+  }
+}

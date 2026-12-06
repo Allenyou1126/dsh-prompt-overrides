@@ -1,0 +1,7 @@
+# dsh-prompt-overrides is meant to be mounted from an agent preset's `plugins`
+# list. This disabled Host row keeps the package installed and discoverable in
+# Plugins without changing the system prompt of any existing session.
+- insert:
+    - id: prompt-overrides
+      name: dsh-prompt-overrides
+      disabled: true

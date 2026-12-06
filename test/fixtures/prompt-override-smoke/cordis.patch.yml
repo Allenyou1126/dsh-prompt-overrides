@@ -1,0 +1,20 @@
+# Installed only for the end-to-end smoke check, then removed.
+- insert:
+    - id: preset-prompt-override-smoke
+      name: '@deepseek-ai/dsh-agent-preset'
+      config:
+        id: prompt-override-smoke
+        name: Prompt override smoke test
+        description: Temporary preset used to verify dsh-prompt-overrides.
+        order: 99
+        plugins:
+          - id: persona
+            name: '@deepseek-ai/dsh-persona'
+            config:
+              prefix: 'SMOKE-ORIGINAL-PERSONA: you are the original smoke-test assistant.'
+          - id: prompt-overrides
+            name: dsh-prompt-overrides
+            config:
+              sections:
+                - name: deployment:persona-prefix
+                  text: 'SMOKE-OVERRIDE-PERSONA: you are the overridden smoke-test assistant.'
