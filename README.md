@@ -2,6 +2,8 @@
 
 在 Agent Preset 的 Cordis 配置中，按名称覆盖系统提示词段落。
 
+兼容 DSH `^0.2.3-alpha.4 || ^0.3.0-rc.1`；开发和集成测试使用 `0.3.0-rc.1`。
+
 仓库：<https://github.com/Allenyou1126/dsh-prompt-overrides>
 
 ## 安装
@@ -42,7 +44,6 @@ dsh plugin --profile <profile> add github:Allenyou1126/dsh-prompt-overrides
 ```
 
 - **自定义 preset bundle**：把这段 row 加到 preset 声明（`@deepseek-ai/dsh-agent-preset` 行）的 `config.plugins` 列表里，例如 bundle 的 `cordis.patch.yml`。
-- **Web preset 编辑器**：在 preset 的插件列表中加入同样一行。
 - 插件 bundle 必须安装在**同一个 profile**。preset 子行从 profile 解析包名，不会从 preset bundle 自己的 `node_modules` 解析。
 
 ## Config
@@ -75,6 +76,6 @@ pnpm install
 pnpm run check
 ```
 
-集成测试使用真实的 `@deepseek-ai/dsh-system-prompt`、`@deepseek-ai/dsh-session-projection` 和 scope 机制，覆盖 preset scope、子 agent scope、懒注册、空文本、销毁恢复、非法配置和 complete section。
+集成测试先加载 `@deepseek-ai/dsh-session-data-persisted`，再加载依赖它的 `@deepseek-ai/dsh-session-projection` 和 `@deepseek-ai/dsh-system-prompt`，覆盖 preset scope、子 agent scope、懒注册、空文本、销毁恢复、非法配置和 complete section。
 
 `test/fixtures/prompt-override-smoke/` 是一个临时 preset bundle：安装到 profile 后，可在 Web GUI 选择 “Prompt override smoke test”，验证模型看到的是 `SMOKE-OVERRIDE-PERSONA` 而不是 `SMOKE-ORIGINAL-PERSONA`。它不随安装包发布，验证完应移除。
